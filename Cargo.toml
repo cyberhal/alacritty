@@ -19,3 +19,6 @@ incremental = false
 [workspace.dependencies]
 toml = "0.9.11"
 toml_edit = "0.24.0"
+
+[patch.crates-io]
+winit = { git = "https://github.com/cyberhal/winit", rev = "cacb6418e2a8764be139ac7a28902973e6f7021d" }
